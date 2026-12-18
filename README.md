@@ -8,10 +8,9 @@ normalizes them into one canonical schema, loads them into a **DuckDB**
 analytics warehouse, quarantines bad rows with a reason, and serves the
 results through a read-only **FastAPI** analytics API and a static HTML report.
 
-**Static report:** [`docs/index.html`](docs/index.html) in this repo (open it in a
-browser). It is set up to publish to GitHub Pages at
-https://auzzybuilds.github.io/support-ops-pipeline/ once Pages is turned on for
-the repo (Settings → Pages → Source: GitHub Actions).
+**Live static report:** <https://auzzybuilds.github.io/support-ops-pipeline/> — generated
+from the warehouse and deployed by `.github/workflows/pages.yml`. The same report is
+committed at [`docs/index.html`](docs/index.html).
 
 ## Why this project
 Support and operations teams often work across several tools, each with its own
@@ -117,3 +116,7 @@ idempotent re-runs, SLA flag correctness, API filters/validation, and the CLI.
 
 ## Documentation
 - [LEARN.md](LEARN.md) — plain-English walkthrough for interviews.
+
+## License
+
+MIT © 2026 Auzzy. See [LICENSE](LICENSE).
