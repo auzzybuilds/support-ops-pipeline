@@ -188,7 +188,7 @@ def build_report(db_path: Path, out_path: Path) -> Path:
 <body><div class="wrap">
 <h1>Support Ops Analytics</h1>
 <p class="sub">Unified view of ticket exports from three support tools (Zendesk, Freshdesk, Intercom) · synthetic sample data ·
-<a href="https://github.com/auzzybuilds/support-ops-pipeline">source on GitHub</a></p>
+<a href="https://github.com/verkstaddev/support-ops-pipeline">source on GitHub</a></p>
 <div class="stats">{stat_html}</div>
 <div class="grid2">
   <div class="card"><h2>Tickets created vs resolved per day</h2>{_line_chart(daily, "day", [("created", "#4f46e5"), ("resolved", "#10b981")])}</div>

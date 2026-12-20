@@ -1,6 +1,6 @@
 # Support Ops Pipeline — ETL + analytics for support ticket exports
 
-[![CI](https://github.com/auzzybuilds/support-ops-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/auzzybuilds/support-ops-pipeline/actions/workflows/ci.yml)
+[![CI](https://github.com/verkstaddev/support-ops-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/verkstaddev/support-ops-pipeline/actions/workflows/ci.yml)
 
 A Python ETL pipeline that takes ticket exports from three different support
 tools (**Zendesk**, **Freshdesk**, **Intercom** — simulated), cleans and
@@ -8,7 +8,7 @@ normalizes them into one canonical schema, loads them into a **DuckDB**
 analytics warehouse, quarantines bad rows with a reason, and serves the
 results through a read-only **FastAPI** analytics API and a static HTML report.
 
-**Live static report:** <https://auzzybuilds.github.io/support-ops-pipeline/> — generated
+**Live static report:** <https://verkstaddev.github.io/support-ops-pipeline/> — generated
 from the warehouse and deployed by `.github/workflows/pages.yml`. The same report is
 committed at [`docs/index.html`](docs/index.html).
 
